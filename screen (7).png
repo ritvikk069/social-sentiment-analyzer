@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sentiment Atelier - Analysis Workspace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#005047",
+                    "on-surface": "#191c1d",
+                    "inverse-on-surface": "#f0f1f2",
+                    "secondary-fixed": "#d7e4ec",
+                    "on-secondary-container": "#5a666d",
+                    "tertiary-fixed-dim": "#7ad7c6",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary": "#00473e",
+                    "inverse-primary": "#8ad3d7",
+                    "surface": "#f8f9fa",
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-fixed": "#111d23",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#97f3e2",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed-dim": "#bbc8d0",
+                    "on-primary-container": "#8fd8dc",
+                    "surface-container": "#edeeef",
+                    "surface-container-high": "#e7e8e9",
+                    "inverse-surface": "#2e3132",
+                    "surface-dim": "#d9dadb",
+                    "outline": "#6f7979",
+                    "primary-fixed-dim": "#8ad3d7",
+                    "outline-variant": "#bec8c9",
+                    "surface-container-low": "#f3f4f5",
+                    "on-tertiary-container": "#7fdbca",
+                    "on-secondary-fixed-variant": "#3c494f",
+                    "primary-fixed": "#a6eff3",
+                    "surface-tint": "#14696d",
+                    "secondary-container": "#d7e4ec",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#00201b",
+                    "on-background": "#191c1d",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#3f4949",
+                    "on-primary-fixed": "#002021",
+                    "surface-variant": "#e1e3e4",
+                    "on-primary-fixed-variant": "#004f53",
+                    "secondary": "#546067",
+                    "tertiary-container": "#006156",
+                    "background": "#f8f9fa",
+                    "error": "#ba1a1a",
+                    "primary": "#00464a",
+                    "primary-container": "#006064",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="hidden md:flex h-screen w-72 flex-col fixed left-0 top-0 bg-slate-50 dark:bg-slate-950 p-6 space-y-8 z-50">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">palette</span>
+</div>
+<div>
+<h2 class="font-['Manrope'] font-extrabold text-cyan-950 dark:text-cyan-50 text-lg leading-tight">The Data Atelier</h2>
+<p class="text-xs font-medium text-slate-500">Editorial Intelligence</p>
+</div>
+</div>
+<div class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-cyan-800 dark:hover:text-cyan-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all duration-200 rounded-lg group" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-['Inter'] text-sm font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-white dark:bg-slate-800 text-cyan-700 dark:text-cyan-300 shadow-sm rounded-lg translate-x-1 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">psychology</span>
+<span class="font-['Inter'] text-sm font-medium">Deep Analysis</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-cyan-800 dark:hover:text-cyan-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-['Inter'] text-sm font-medium">Editorial Reports</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-cyan-800 dark:hover:text-cyan-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined">waves</span>
+<span class="font-['Inter'] text-sm font-medium">Sentiment Stream</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-cyan-800 dark:hover:text-cyan-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Inter'] text-sm font-medium">System Settings</span>
+</a>
+</div>
+<div class="mt-auto pt-6">
+<button class="w-full py-4 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-xl font-semibold shadow-lg hover:shadow-cyan-900/20 transition-all active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg">add</span>
+                New Analysis
+            </button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 md:ml-72 flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg flex justify-between items-center px-8 py-4 w-full docked full-width top-0 z-40 shadow-[0_24_48px_rgba(25,28,29,0.06)]">
+<div class="flex items-center gap-6">
+<span class="text-2xl font-bold text-cyan-950 dark:text-cyan-50 font-['Manrope'] tracking-tight">Sentiment Atelier</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-4 text-slate-500">
+<button class="hover:bg-slate-50 dark:hover:bg-slate-800 p-2 rounded-full transition-colors"><span class="material-symbols-outlined">notifications</span></button>
+<button class="hover:bg-slate-50 dark:hover:bg-slate-800 p-2 rounded-full transition-colors"><span class="material-symbols-outlined">help_outline</span></button>
+</div>
+<div class="h-10 w-10 rounded-full bg-slate-200 overflow-hidden">
+<img alt="Analyst Profile" class="w-full h-full object-cover" data-alt="professional headshot of a business analyst in a light grey studio background, soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjWRVzZrj1g1PJCAYe5A9R27ax0QjwfM1MeJmUamGyKRg5hMIYhFHp1WAdhiO1IPLhtk2TUgtdqGciH6Xfy4XWimq0K5ZHGNgVtQUY70mipCM5BA0Y-oItKVt3MoN-jeCsC_dUUah8MKnpZUjXDutvw454yIsk919StZDGPQOJMd1c2j-IhwkaiNcOYkGZGY45-BIiH28hgQMSBgQiTQo2X5k4Ydr5llNsCMCpWXy4UAj314ONWvOTKPfLxZ9kvS_FDq50LWdsfR4"/>
+</div>
+</div>
+</header>
+<!-- Content Canvas -->
+<div class="flex-1 p-8 md:p-12 max-w-7xl mx-auto w-full">
+<!-- Analysis Hero Section -->
+<section class="mb-16">
+<div class="mb-10 max-w-2xl">
+<h1 class="text-5xl font-['Manrope'] font-extrabold text-primary mb-4 leading-tight">Initiate Inquiry</h1>
+<p class="text-lg text-secondary leading-relaxed">Synthesize public sentiment across the digital landscape. Our atelier deciphers the nuances of global conversation in real-time.</p>
+</div>
+<!-- Central Analysis Interface -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_24_48px_rgba(25,28,29,0.04)] relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full -mr-32 -mt-32 transition-transform group-hover:scale-110 duration-700"></div>
+<div class="relative z-10 space-y-8">
+<!-- Primary Search -->
+<div class="relative">
+<label class="block text-xs font-bold uppercase tracking-widest text-primary mb-3">Subject Identification</label>
+<input class="w-full text-2xl md:text-3xl font-['Manrope'] bg-transparent border-b-2 border-slate-100 focus:border-primary focus:ring-0 transition-all py-4 placeholder:text-slate-300" placeholder="Enter keywords, #hashtags, or @handles..." type="text"/>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+<!-- Platform Selection -->
+<div>
+<label class="block text-xs font-bold uppercase tracking-widest text-primary mb-5">Source Ecosystems</label>
+<div class="flex flex-wrap gap-3">
+<label class="flex items-center gap-2 px-4 py-2 bg-surface-container-low rounded-lg cursor-pointer hover:bg-primary/5 transition-colors group">
+<input checked="" class="rounded-sm text-primary focus:ring-primary/20 border-slate-300" type="checkbox"/>
+<span class="text-sm font-medium text-slate-700">Twitter</span>
+</label>
+<label class="flex items-center gap-2 px-4 py-2 bg-surface-container-low rounded-lg cursor-pointer hover:bg-primary/5 transition-colors">
+<input checked="" class="rounded-sm text-primary focus:ring-primary/20 border-slate-300" type="checkbox"/>
+<span class="text-sm font-medium text-slate-700">Reddit</span>
+</label>
+<label class="flex items-center gap-2 px-4 py-2 bg-surface-container-low rounded-lg cursor-pointer hover:bg-primary/5 transition-colors">
+<input class="rounded-sm text-primary focus:ring-primary/20 border-slate-300" type="checkbox"/>
+<span class="text-sm font-medium text-slate-700">Instagram</span>
+</label>
+<label class="flex items-center gap-2 px-4 py-2 bg-surface-container-low rounded-lg cursor-pointer hover:bg-primary/5 transition-colors">
+<input class="rounded-sm text-primary focus:ring-primary/20 border-slate-300" type="checkbox"/>
+<span class="text-sm font-medium text-slate-700">YouTube</span>
+</label>
+</div>
+</div>
+<!-- Advanced Parameters -->
+<div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-4">
+<label class="block text-xs font-bold uppercase tracking-widest text-primary">Temporal Range</label>
+<div class="flex items-center gap-4">
+<div class="flex-1 bg-surface-container-low rounded-lg px-4 py-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-400 text-sm">calendar_today</span>
+<span class="text-sm text-slate-600">Last 7 Days</span>
+</div>
+<button class="p-2 text-primary hover:bg-primary/5 rounded-lg"><span class="material-symbols-outlined">expand_more</span></button>
+</div>
+</div>
+<div class="space-y-4">
+<label class="block text-xs font-bold uppercase tracking-widest text-primary">Linguistic Filter</label>
+<div class="flex items-center gap-4">
+<div class="flex-1 bg-surface-container-low rounded-lg px-4 py-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-400 text-sm">language</span>
+<span class="text-sm text-slate-600">Global (Multi-ling)</span>
+</div>
+<button class="p-2 text-primary hover:bg-primary/5 rounded-lg"><span class="material-symbols-outlined">expand_more</span></button>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-6 flex justify-end">
+<button class="px-10 py-4 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-xl font-bold shadow-xl flex items-center gap-3 hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">analytics</span>
+                                Generate Deep Insight
+                            </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Recent Analyses - Asymmetric Bento Layout -->
+<section>
+<div class="flex justify-between items-end mb-8">
+<div>
+<h3 class="text-2xl font-bold text-cyan-950 font-['Manrope']">Recent Explorations</h3>
+<p class="text-sm text-slate-500">Access your historical editorial data</p>
+</div>
+<button class="text-primary font-semibold text-sm hover:underline">View All Intelligence</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 gap-6">
+<!-- Featured Recent -->
+<div class="md:col-span-2 lg:col-span-3 bg-surface-container-low rounded-xl p-6 hover:shadow-lg transition-all border border-transparent hover:border-outline-variant/20 group">
+<div class="flex justify-between items-start mb-12">
+<span class="px-3 py-1 bg-tertiary-container/10 text-tertiary text-[10px] font-bold uppercase tracking-widest rounded-full">Active Monitoring</span>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-primary transition-colors">arrow_outward</span>
+</div>
+<h4 class="text-2xl font-bold text-primary mb-2">Sustainable Fashion 2024</h4>
+<div class="flex items-center gap-4 text-xs text-secondary font-medium">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">calendar_month</span> 2h ago</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">forum</span> 12.4k Mentions</span>
+</div>
+<div class="mt-8 h-2 w-full bg-slate-200 rounded-full overflow-hidden flex">
+<div class="h-full bg-tertiary w-3/4"></div>
+<div class="h-full bg-error w-1/4"></div>
+</div>
+<div class="mt-2 flex justify-between text-[10px] font-bold uppercase text-slate-400">
+<span>Positive Echo</span>
+<span>Critical Discourse</span>
+</div>
+</div>
+<!-- Compact Recent 1 -->
+<div class="md:col-span-2 lg:col-span-3 bg-surface-container-lowest rounded-xl p-6 shadow-sm hover:shadow-md transition-all border border-transparent hover:border-outline-variant/20 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-4">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Archived Analysis</span>
+</div>
+<h4 class="text-xl font-bold text-primary">Quantum Computing IPO</h4>
+<p class="text-sm text-secondary mt-1">Global market sentiment overview</p>
+</div>
+<div class="mt-8 flex justify-between items-center">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full bg-slate-200 border-2 border-white flex items-center justify-center overflow-hidden"><span class="text-[10px] font-bold">TW</span></div>
+<div class="w-8 h-8 rounded-full bg-slate-200 border-2 border-white flex items-center justify-center overflow-hidden"><span class="text-[10px] font-bold">RD</span></div>
+</div>
+<button class="text-primary font-bold text-xs flex items-center gap-1">Open <span class="material-symbols-outlined text-sm">chevron_right</span></button>
+</div>
+</div>
+<!-- Smaller Recent 2 -->
+<div class="md:col-span-2 lg:col-span-2 bg-surface-container-lowest rounded-xl p-6 shadow-sm hover:shadow-md transition-all border border-transparent hover:border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mb-4">person_search</span>
+<h4 class="font-bold text-primary">@brand_alpha</h4>
+<p class="text-xs text-secondary mb-4">Competitor Handle Track</p>
+<div class="text-lg font-bold text-tertiary">Neutral</div>
+</div>
+<!-- Smaller Recent 3 -->
+<div class="md:col-span-2 lg:col-span-2 bg-surface-container-lowest rounded-xl p-6 shadow-sm hover:shadow-md transition-all border border-transparent hover:border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mb-4">trending_up</span>
+<h4 class="font-bold text-primary">#Renewables</h4>
+<p class="text-xs text-secondary mb-4">Public Policy Stream</p>
+<div class="text-lg font-bold text-tertiary">+14.2%</div>
+</div>
+<!-- Smaller Recent 4 (Map Context) -->
+<div class="md:col-span-4 lg:col-span-2 bg-surface-container-lowest rounded-xl p-6 shadow-sm hover:shadow-md transition-all border border-transparent hover:border-outline-variant/20 overflow-hidden relative">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-primary mb-4">map</span>
+<h4 class="font-bold text-primary">Brussels Summit</h4>
+<p class="text-xs text-secondary">Geo-fenced Sentiment</p>
+</div>
+<div class="absolute bottom-0 right-0 w-full h-1/2 opacity-20">
+<img alt="map context" class="w-full h-full object-cover grayscale" data-location="Brussels" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjna2a2Sf4foJs-Dlvgp_hmXep3NrRR3zwjBFLV5R2BXzIJAfoYXoIxLNevRUjNyvoz1_LcQfRL7p-f-RahW6Hb4REtOWpcvktM9qBn2OeMnUz845vPiIXzFLEuw5lbMIVFUDGaYJI4lpL7CcOUlKWd1Qrmx1IjXUU3d_Ag_ZIyFSNMTdKt8keIT6NuWYTwZFyud3cAp58G3It0LFojbI_VVRyxOeKcP5OvEuzZee5eiUgI9Gni1QyNbj_E7Q4mBITZc87VyVTZMo"/>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer / Branding -->
+<footer class="p-8 text-center">
+<p class="text-xs font-medium text-slate-400 tracking-widest uppercase">Proprietary Analytical Engine © 2024 Sentiment Atelier</p>
+</footer>
+</main>
+</body></html>

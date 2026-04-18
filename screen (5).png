@@ -1,0 +1,216 @@
+Okay, since no specific context was provided, I'm going to create a **Project PRD (Product Requirements Document) / Brief Template**. This template is designed to be comprehensive and can be filled in with the specifics of your project.
+
+Think of this as the "blueprint" you'd use to define and kick off any new product or feature initiative.
+
+---
+
+## Project PRD / Brief Template
+
+**Project Title:** `[Insert Project Name Here, e.g., "Customer Onboarding Redesign," "New AI-Powered Search Feature," "Internal Tool for Sales Team"]`
+**Date:** `[YYYY-MM-DD]`
+**Version:** `[e.g., 1.0 - Initial Draft, 1.1 - Stakeholder Review, 2.0 - Approved]`
+**Author:** `[Your Name/Team]`
+**Stakeholders:** `[List key stakeholders: e.g., Head of Product, Engineering Lead, Marketing Lead, Sales Lead, Customer Support Lead]`
+
+---
+
+### 1. Executive Summary
+
+*   **What is this project about?** (High-level overview of the feature/product.)
+*   **Why are we doing it?** (Briefly state the core problem it solves or the opportunity it addresses.)
+*   **What is the expected impact?** (Summarize the key outcomes or benefits.)
+
+`[Example:] This project aims to redesign our existing customer onboarding flow to reduce first-week churn by 15% and improve new user activation rates by 20%. The current process is confusing and lacks clear guidance, leading to early user drop-off. By implementing a more intuitive, personalized, and milestone-driven onboarding experience, we expect to significantly improve user retention and product engagement.`
+
+---
+
+### 2. Problem Statement
+
+*   **What specific problem are we trying to solve?** (Focus on the user pain point or business inefficiency.)
+*   **Who is experiencing this problem?** (Specific user segments or internal teams.)
+*   **What is the current impact of this problem?** (Quantify if possible - e.g., lost revenue, increased support tickets, low engagement.)
+
+`[Example:] Our current customer onboarding process has a 30% drop-off rate within the first 7 days, primarily impacting new SMB customers. Users report difficulty understanding key features and value propositions, leading to increased support queries (avg. 100/week related to setup) and ultimately, churn. This translates to an estimated $50,000 monthly revenue loss.`
+
+---
+
+### 3. Goals & Objectives
+
+*   **What do we aim to achieve with this project?** (SMART: Specific, Measurable, Achievable, Relevant, Time-bound objectives.)
+*   **How will we measure success?** (Key Performance Indicators - KPIs.)
+
+| Objective (SMART)                                | Target Metric & Baseline                                     | Timeline  |
+| :------------------------------------------------ | :----------------------------------------------------------- | :-------- |
+| Increase New User Activation Rate                 | Achieve 80% activation (vs. 60% baseline)                  | Q3 2024   |
+| Reduce First-Week Churn for New Customers         | Decrease churn to 15% (vs. 30% baseline)                   | Q3 2024   |
+| Decrease Onboarding-Related Support Tickets       | Reduce relevant support tickets by 50% (vs. 100/week baseline) | Q4 2024   |
+| Improve New User Satisfaction with Onboarding Flow | Achieve a CSAT score of 4.5/5 (vs. 3.0/5 baseline)           | Q3 2024   |
+
+---
+
+### 4. Target Audience / Users
+
+*   **Who are the primary users of this feature/product?** (Personas, segments.)
+*   **What are their key characteristics, needs, and motivations relevant to this project?**
+*   **Are there any secondary users or beneficiaries?**
+
+`[Example:]`
+*   **Primary User:** SMB Customer (e.g., Sarah, Small Business Owner): New to our platform, tech-savvy but time-constrained, needs to quickly understand how our tool solves her core business problem (e.g., managing inventory). Her motivation is efficiency and clear value.
+*   **Secondary User:** Customer Success Manager (Internal): Benefits from reduced support load and more successful customer handoffs.
+
+---
+
+### 5. Proposed Solution & Features
+
+*   **Describe the high-level solution.** (How will it address the problem?)
+*   **List key features or user stories.** (What will be built? Prioritize them.)
+*   **Consider an MVP (Minimum Viable Product) and future iterations.**
+
+**High-Level Solution:**
+`[Example:] Implement a multi-step, guided onboarding wizard integrated directly into the product. This wizard will dynamically adapt based on user input and initial product usage, highlighting relevant features and providing contextual help.`
+
+**Key Features (MVP Focus):**
+
+1.  **Personalized Welcome Flow:**
+    *   User Story: As a new user, I want to be greeted with a personalized message and a clear starting point so I feel welcomed and know where to begin.
+    *   Details: Collect industry/role upon signup, tailor initial messaging.
+2.  **Interactive Walkthroughs for Core Features:**
+    *   User Story: As a new user, I want to be guided through the essential features relevant to my use case so I can quickly understand how to get value.
+    *   Details: Contextual tooltips, short in-app tutorials for 3 core functionalities (e.g., "Create First Project," "Invite Team Member," "Connect Integration").
+3.  **Progress Tracking & Gamification:**
+    *   User Story: As a new user, I want to see my progress through the onboarding and receive positive reinforcement so I stay motivated to complete it.
+    *   Details: Progress bar, checklist of completed tasks, small celebratory animations upon milestone completion.
+4.  **Resource Hub Access:**
+    *   User Story: As a new user, I want easy access to help documentation and video tutorials within the onboarding flow so I can find answers quickly if I get stuck.
+    *   Details: Link to relevant knowledge base articles and a short video library.
+
+**Future Iterations (Post-MVP):**
+*   In-app chatbot integration for real-time support.
+*   Automated email drip campaign complementing in-app guidance.
+*   Advanced personalization based on in-app behavior analytics.
+
+---
+
+### 6. Out of Scope
+
+*   **What will NOT be included in this project?** (Crucial for managing expectations and preventing scope creep.)
+
+`[Example:]`
+*   Redesign of the signup page itself (focus is post-signup).
+*   Deep integration with third-party training platforms.
+*   Live chat support within the onboarding flow (will be a separate project).
+*   Any changes to core feature functionality outside of onboarding context.
+
+---
+
+### 7. Key Metrics & Success Criteria
+
+*   **List the specific KPIs from Section 3.**
+*   **What qualitative criteria will define success?** (e.g., positive user feedback, ease of use, internal team satisfaction.)
+
+**Quantitative Metrics (KPIs):**
+*   New User Activation Rate (as defined by `[specific action, e.g., "created first project"]`)
+*   7-Day Churn Rate
+*   Onboarding-Related Support Ticket Volume
+*   Onboarding Flow Completion Rate
+*   CSAT/NPS score for new users specifically regarding onboarding experience
+
+**Qualitative Criteria:**
+*   Positive feedback from user interviews and surveys specifically mentioning ease of setup and understanding.
+*   Internal team (CSM, Sales) expresses confidence in the new onboarding process.
+*   Improved user sentiment reflected in social media or review platforms.
+
+---
+
+### 8. Assumptions
+
+*   **What conditions or facts are we assuming to be true for this project to succeed?** (e.g., "Our analytics infrastructure is robust enough to track new metrics.")
+
+`[Example:]`
+*   Our existing analytics infrastructure is sufficient to track the required onboarding metrics.
+*   Users are willing to provide basic information (industry/role) during onboarding for personalization.
+*   Engineering resources will be available as planned.
+*   Existing API integrations for core features remain stable.
+
+---
+
+### 9. Constraints
+
+*   **What limitations (budget, time, resources, technical, compliance) will impact this project?**
+
+`[Example:]`
+*   **Time:** Must launch MVP by end of Q3 2024 to align with marketing campaign.
+*   **Budget:** Max budget of $X for external design/content resources.
+*   **Resources:** Dedicated team of 2 engineers, 1 designer, 0.5 PM. No additional headcount.
+*   **Technical:** Must integrate seamlessly with existing React frontend and Node.js backend architecture.
+
+---
+
+### 10. Dependencies
+
+*   **What other teams, systems, or projects does this project rely on?**
+
+`[Example:]`
+*   **Marketing Team:** Needs to align messaging for pre-onboarding communications.
+*   **Data/Analytics Team:** For setting up new event tracking and dashboard reporting.
+*   **Legal/Compliance:** Review for any data privacy implications of collecting user info.
+*   **UX Research Team:** For initial user interviews and usability testing.
+*   **Customer Support Team:** For training on new onboarding flow and updating support documentation.
+
+---
+
+### 11. High-Level Timeline / Phases
+
+*   **Provide an estimated timeline for key milestones.** (Discovery, Design, Development, QA, Launch.)
+
+| Phase          | Estimated Duration | Key Milestones                                     | Target Dates        |
+| :------------- | :----------------- | :------------------------------------------------- | :------------------ |
+| **Discovery**  | 2 weeks            | User Research, Competitive Analysis, Requirements Refinement | `[Month Day]` - `[Month Day]` |
+| **Design**     | 3 weeks            | Wireframes, Mockups, Prototype, User Testing       | `[Month Day]` - `[Month Day]` |
+| **Development**| 6 weeks            | Frontend Dev, Backend Dev, Integration             | `[Month Day]` - `[Month Day]` |
+| **QA/Testing** | 2 weeks            | Internal QA, Bug Fixes, UAT (User Acceptance Testing) | `[Month Day]` - `[Month Day]` |
+| **Launch**     | 1 day              | Go-Live, Post-Launch Monitoring                    | `[Month Day]`       |
+| **Post-Launch**| Ongoing            | A/B Testing, Iteration Planning                    | `[Month Day]` Onwards |
+
+---
+
+### 12. Risks
+
+*   **Identify potential risks that could impact the project's success, scope, or timeline.**
+*   **Suggest mitigation strategies.**
+
+| Risk                                     | Impact               | Probability | Mitigation Strategy                                     |
+| :--------------------------------------- | :------------------- | :---------- | :------------------------------------------------------ |
+| Lower-than-expected user engagement with new flow | Missed activation/churn targets | Medium      | A/B test different welcome messages; iterate on feature highlights. |
+| Technical complexities/bugs during integration   | Delay launch, poor user experience | Medium      | Thorough technical design review; phased rollout; dedicated QA. |
+| Scope creep from stakeholder requests            | Project delays, resource drain | High        | Strict adherence to MVP; clear "out of scope" section; frequent stakeholder communication. |
+| Insufficient analytics data for evaluation      | Unable to measure success | Low         | Dedicated analytics setup well in advance; pre-launch data validation. |
+
+---
+
+### 13. Open Questions
+
+*   **List any critical questions that still need to be answered or decisions that need to be made.**
+
+`[Example:]`
+*   What is the specific definition of "activation" for tracking purposes?
+*   Should we implement a mandatory vs. optional onboarding flow?
+*   What specific metrics should be displayed on the post-launch dashboard?
+*   Which tool should we use for in-app messaging/walkthroughs (build vs. buy)?
+
+---
+
+### 14. Appendix (Optional)
+
+*   **Links to supporting documents, research, mockups, etc.**
+
+`[Example:]`
+*   **User Research Findings:** `[Link to Confluence/Google Doc]`
+*   **Competitive Analysis:** `[Link to Spreadsheet]`
+*   **Initial Wireframes/Mockups:** `[Link to Figma/Miro Board]`
+*   **Technical Design Document (Draft):** `[Link to Confluence]`
+*   **Market Opportunity Analysis:** `[Link to Presentation]`
+
+---
+
+**Remember:** This PRD is a living document. It should be reviewed, updated, and communicated regularly throughout the project lifecycle.
